@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "cart": "Carrito",
+    "account": "Cuenta",
+    "darkMode": "Modo Oscuro",
+    "lightMode": "Modo Claro"
+  },
+  "home": {
+    "hero": {
+      "title": "Equipamiento Deportivo Premium",
+      "subtitle": "Eleva tu rendimiento con nuestro equipamiento deportivo de alta calidad",
+      "cta": "Comprar Ahora"
+    },
+    "featured": {
+      "title": "Productos Destacados",
+      "viewAll": "Ver Todos"
+    },
+    "categories": {
+      "title": "Comprar por Categoría",
+      "fitness": "Equipamiento de Fitness",
+      "clothing": "Ropa Deportiva",
+      "streetWorkout": "Street Workout",
+      "accessories": "Accesorios"
+    },
+    "hotDeals": {
+      "title": "Ofertas Especiales",
+      "subtitle": "Ofertas por Tiempo Limitado"
+    }
+  },
+  "products": {
+    "title": "Productos",
+    "category": "Categoría",
+    "price": "Precio",
+    "sort": "Ordenar",
+    "filter": "Filtrar",
+    "allCategories": "Todas las Categorías",
+    "allPrices": "Todos los Precios",
+    "featured": "Destacados",
+    "priceLowToHigh": "Precio: Menor a Mayor",
+    "priceHighToLow": "Precio: Mayor a Menor",
+    "newest": "Más Recientes",
+    "addToCart": "Añadir al Carrito",
+    "outOfStock": "Agotado",
+    "inStock": "En Stock",
+    "reviews": "Reseñas",
+    "description": "Descripción",
+    "specifications": "Especificaciones",
+    "relatedProducts": "Productos Relacionados"
+  },
+  "cart": {
+    "title": "Carrito de Compras",
+    "empty": "Tu carrito está vacío",
+    "continueShopping": "Continuar Comprando",
+    "orderSummary": "Resumen del Pedido",
+    "subtotal": "Subtotal",
+    "shipping": "Envío",
+    "tax": "Impuestos",
+    "total": "Total",
+    "checkout": "Finalizar Compra",
+    "clearCart": "Vaciar Carrito",
+    "size": "Talla",
+    "color": "Color"
+    
+  },
+  "common": {
+    "products": "Productos",
+    "home": "Inicio"
+  }
+  
+}

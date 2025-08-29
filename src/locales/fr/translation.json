@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "about": "À propos",
+    "contact": "Contact",
+    "cart": "Panier",
+    "account": "Compte",
+    "darkMode": "Mode sombre",
+    "lightMode": "Mode clair"
+  },
+  "home": {
+    "hero": {
+      "title": "Équipement sportif premium",
+      "subtitle": "Améliorez vos performances avec notre équipement sportif de haute qualité",
+      "cta": "Acheter maintenant"
+    },
+    "featured": {
+      "title": "Produits en vedette",
+      "viewAll": "Voir tout"
+    },
+    "categories": {
+      "title": "Parcourir par catégorie",
+      "fitness": "Équipement de fitness",
+      "clothing": "Vêtements de sport",
+      "streetWorkout": "Street workout",
+      "accessories": "Accessoires"
+    },
+    "hotDeals": {
+      "title": "Offres Spéciales",
+      "subtitle": "Offres à Durée Limitée",
+      "discount": "{{percent}}% de réduction"
+    }
+  },
+  "products": {
+    "title": "Produits",
+    "category": "Catégorie",
+    "price": "Prix",
+    "sort": "Trier par",
+    "filter": "Filtres",
+    "allCategories": "Toutes les catégories",
+    "allPrices": "Tous les prix",
+    "featured": "En vedette",
+    "priceLowToHigh": "Prix: croissant",
+    "priceHighToLow": "Prix: décroissant",
+    "newest": "Plus récent",
+    "addToCart": "Ajouter au panier",
+    "outOfStock": "Rupture de stock",
+    "inStock": "En stock",
+    "reviews": "Avis",
+    "description": "Description",
+    "specifications": "Spécifications",
+    "relatedProducts": "Produits connexes"
+  },
+  "cart": {
+    "title": "Panier d'achat",
+    "empty": "Votre panier est vide",
+    "continueShopping": "Continuer vos achats",
+    "orderSummary": "Résumé de la commande",
+    "subtotal": "Sous-total",
+    "shipping": "Livraison",
+    "tax": "Taxes",
+    "total": "Total",
+    "checkout": "Passer à la caisse",
+    "clearCart": "Vider le panier",
+    "size": "Taille",
+    "color": "Couleur"
+  },
+  "common": {
+    "products": "Produits",
+    "home": "Accueil"
+  }
+}
